@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="554" viewBox="0 0 1000 554" role="img" aria-labelledby="title desc">
+<title id="title">FeatherS3 carrier: the C3 check</title>
+<desc id="desc">C3 is a 22 microfarad capacitor in the schematic and a part number in the assembly list. The graph shows the pad and placement positions on the original board, not a redesigned board.</desc>
+<rect width="1000" height="554" fill="#0e2031" rx="18"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#edf5fb">
+<text x="57" y="50" font-size="17" font-weight="bold" letter-spacing="2" fill="#9cd6d0">REV.20260717</text>
+<rect x="96" y="89" width="182.88" height="406.4" rx="20.32" fill="#134c4b" stroke="#81bcb6" stroke-width="2"/>
+<circle cx="258.83" cy="154.59" r="2.25" fill="#a7cdc8"/>
+<circle cx="258.83" cy="178.19" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.59" cy="315.48" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.59" cy="323.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="145.84" cy="323.16" r="4.6" fill="#ffd175"/>
+<circle cx="161.04" cy="323.16" r="4.6" fill="#ffd175"/>
+<circle cx="247.04" cy="266.71" r="2.25" fill="#a7cdc8"/>
+<circle cx="247.04" cy="259.03" r="2.25" fill="#a7cdc8"/>
+<circle cx="169.84" cy="209.96" r="2.25" fill="#a7cdc8"/>
+<circle cx="169.84" cy="193.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="231.68" cy="302.90" r="2.25" fill="#a7cdc8"/>
+<circle cx="248.48" cy="302.90" r="2.25" fill="#a7cdc8"/>
+<circle cx="209.84" cy="152.76" r="4.5" fill="#a7cdc8"/>
+<circle cx="189.84" cy="152.76" r="4.5" fill="#a7cdc8"/>
+<circle cx="169.84" cy="152.76" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="139.80" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="322.68" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="343.00" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="363.32" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="383.64" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="403.96" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="424.28" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="444.60" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="160.12" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="180.44" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="200.76" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="221.08" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="241.40" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="261.72" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="282.04" r="4.5" fill="#a7cdc8"/>
+<circle cx="106.16" cy="302.36" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="444.60" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="261.72" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="241.40" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="221.08" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="424.28" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="403.96" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="383.64" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="363.32" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="343.00" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="322.68" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="302.36" r="4.5" fill="#a7cdc8"/>
+<circle cx="268.72" cy="282.04" r="4.5" fill="#a7cdc8"/>
+<circle cx="128.84" cy="276.66" r="2.25" fill="#a7cdc8"/>
+<circle cx="128.84" cy="291.26" r="2.25" fill="#a7cdc8"/>
+<circle cx="155.04" cy="291.26" r="2.25" fill="#a7cdc8"/>
+<circle cx="155.04" cy="276.66" r="2.25" fill="#a7cdc8"/>
+<circle cx="160.74" cy="306.36" r="2.25" fill="#a7cdc8"/>
+<circle cx="146.14" cy="306.36" r="2.25" fill="#a7cdc8"/>
+<circle cx="143.15" cy="236.05" r="2.25" fill="#a7cdc8"/>
+<circle cx="143.15" cy="221.45" r="2.25" fill="#a7cdc8"/>
+<circle cx="232.44" cy="287.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="247.04" cy="287.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="205.94" cy="305.76" r="2.25" fill="#a7cdc8"/>
+<circle cx="205.94" cy="300.56" r="2.25" fill="#a7cdc8"/>
+<circle cx="205.94" cy="295.36" r="2.25" fill="#a7cdc8"/>
+<circle cx="205.94" cy="290.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.94" cy="290.16" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.94" cy="295.36" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.94" cy="300.56" r="2.25" fill="#a7cdc8"/>
+<circle cx="188.94" cy="305.76" r="2.25" fill="#a7cdc8"/>
+<circle cx="197.44" cy="303.96" r="2.25" fill="#a7cdc8"/>
+<circle cx="178.04" cy="242.72" r="2.25" fill="#a7cdc8"/>
+<circle cx="178.04" cy="252.88" r="2.25" fill="#a7cdc8"/>
+<circle cx="178.04" cy="263.04" r="2.25" fill="#a7cdc8"/>
+<circle cx="178.04" cy="273.20" r="2.25" fill="#a7cdc8"/>
+<circle cx="217.64" cy="273.20" r="2.25" fill="#a7cdc8"/>
+<circle cx="217.64" cy="263.04" r="2.25" fill="#a7cdc8"/>
+<circle cx="217.64" cy="252.88" r="2.25" fill="#a7cdc8"/>
+<circle cx="217.64" cy="242.72" r="2.25" fill="#a7cdc8"/>
+<path d="M256.83 166.39h4 M258.83 164.39v4" stroke="white" stroke-width="1.25"/>
+<path d="M186.59 319.32h4 M188.59 317.32v4" stroke="white" stroke-width="1.25"/>
+<path d="M151.44 323.16h4 M153.44 321.16v4" stroke="white" stroke-width="1.25"/>
+<path d="M245.04 262.87h4 M247.04 260.87v4" stroke="white" stroke-width="1.25"/>
+<path d="M167.84 201.56h4 M169.84 199.56v4" stroke="white" stroke-width="1.25"/>
+<path d="M238.08 302.90h4 M240.08 300.90v4" stroke="white" stroke-width="1.25"/>
+<path d="M126.84 283.96h4 M128.84 281.96v4" stroke="white" stroke-width="1.25"/>
+<path d="M153.04 283.96h4 M155.04 281.96v4" stroke="white" stroke-width="1.25"/>
+<path d="M151.44 306.36h4 M153.44 304.36v4" stroke="white" stroke-width="1.25"/>
+<path d="M141.15 228.75h4 M143.15 226.75v4" stroke="white" stroke-width="1.25"/>
+<path d="M237.74 287.16h4 M239.74 285.16v4" stroke="white" stroke-width="1.25"/>
+<path d="M195.44 297.96h4 M197.44 295.96v4" stroke="white" stroke-width="1.25"/>
+<path d="M195.84 257.96h4 M197.84 255.96v4" stroke="white" stroke-width="1.25"/>
+<rect x="137" y="313" width="33" height="20" fill="none" rx="5" stroke="#ffd175" stroke-width="2"/>
+<path d="M170 323 H304 L322 305 H346" fill="none" stroke="#ffd175" stroke-width="2"/>
+<text x="187" y="524" font-size="16" fill="#bdd2df" text-anchor="middle">22.86 × 50.80 mm</text>
+<text x="371" y="73" font-size="36" font-weight="bold">Finding C3 on the carrier</text>
+<text x="371" y="113" fill="#b6d1e0" font-size="20">Follow the order code, not just the value column.</text>
+<path d="M371 152 H938 M371 377 H938" stroke="#466073"/>
+<g font-size="19" fill="#afd1d8">
+<text x="371" y="196">SCHEMATIC</text>
+<text x="371" y="241">BOM / CPL LABEL</text>
+<text x="371" y="286">ORDER CODE</text>
+<text x="371" y="331">PAD NETS</text>
+</g>
+<g font-size="22" font-family="monospace" fill="#ffd175">
+<text x="600" y="196">C3 · 22uF</text>
+<text x="600" y="241">C_0805_2012Metric</text>
+<text x="600" y="286">C6119899</text>
+<text x="600" y="331">+3V3 / GND</text>
+</g>
+<text x="371" y="421" font-size="23" font-weight="bold">14 BOM lines · 16 placements · 70 pads</text>
+<text x="371" y="459" font-size="18" fill="#b6d1e0">Top pad positions only. No traces or design-rule checks.</text>
+<text x="371" y="492" font-size="18" fill="#b6d1e0">Reference board, not a relay or sensor revision.</text>
+</g></svg>

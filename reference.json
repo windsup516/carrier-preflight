@@ -1,0 +1,11 @@
+{
+  "commit": "71cb66696b89388d2f4004bbc5699a8d81c16983",
+  "repo": "JanM321/esphome-lg-controller",
+  "sha256": {
+    "BOM-lg_hvac_esp32.csv": "b9a147cd9517f3adc194a7e89b59726f4125b9d99ed2c0099d8be566e59cace8",
+    "CPL-lg_hvac_esp32.csv": "f18acd722adce4ab11a52fcec1d5617047e37b799936168f5de546a2e8f66a1d",
+    "GERBER-lg_hvac_esp32.zip": "84239046b6a61583cf415b41c31805bf8073951079df4e440684e037d3364fd6",
+    "lg_hvac_esp32.kicad_pcb": "9209f4d606971b2303d8de9340ff0307420255682e609d343d24a584b44c417a",
+    "lg_hvac_esp32.kicad_sch": "707cf2f8987db39ae261c478cb6b565472a35834da984cfe7cc2237ab5eb1039"
+  }
+}

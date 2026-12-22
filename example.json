@@ -1,0 +1,27 @@
+{
+  "status": "REFERENCE MATCH ONLY",
+  "board_marking": "Rev.20260717",
+  "outline_extents_mm": [
+    22.86,
+    50.8
+  ],
+  "copper_layers": 4,
+  "bom_rows": 14,
+  "placed_references": 16,
+  "top_pad_flashes": 70,
+  "schematic_order_codes": 14,
+  "C3": {
+    "schematic": "22uF",
+    "bom_label": "C_0805_2012Metric",
+    "order_code": "C6119899",
+    "pad_nets": [
+      "+3V3",
+      "GND"
+    ],
+    "center_mm": [
+      98.7,
+      -54.4
+    ]
+  },
+  "new_design": "Not present. No damper relays, probe terminals or additional GPIO terminals."
+}
